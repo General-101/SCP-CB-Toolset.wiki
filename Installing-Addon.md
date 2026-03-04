@@ -14,7 +14,7 @@ Installing the addon will require Blender 5.0+ at least.
 
 4. The addon should show up in the addon list by now. Ensure it's enabled by hitting the checkbox next to the addon name in the list. There should also be an arrow that points right next to the checkbox here. You'll want to press that to expand the addon details. Here there an option for setting the path to the game root for SCP Containment Breach. You'll want to set this so that the importer can find assets referenced by the files you are importing.
 
-<img width="693" height="535" alt="image" src="https://github.com/user-attachments/assets/a369011f-7bba-4e3f-b9fd-1afb4bb52d89" />
+<img width="842" height="547" alt="image" src="https://github.com/user-attachments/assets/1f3d4d6e-ebbf-499e-a0cf-23b5e1682897" />
 
 5. Go to the bottom left and find the icon with 3 lines going horizontally. Click it and hit save preferences.
 
