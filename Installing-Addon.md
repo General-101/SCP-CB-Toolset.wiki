@@ -10,8 +10,7 @@ Installing the addon will require Blender 5.0+ at least.
 
 3. You should end up on a screen that looks like this. You'll want to click the downwards arrow at the top right of the preferences window and hit install from disk. Go to the location where you placed the scp-cb-asset-blender-toolset-v(numbers).zip file from before and press install from disk at the bottom right of the preferences window.
 
-<img width="829" height="548" alt="image" src="https://github.com/user-attachments/assets/eb3141e0-0682-4b26-ace8-47e5e8c723f9" />
-
+<img width="842" height="546" alt="image" src="https://github.com/user-attachments/assets/351606e1-8d42-4a3e-9bea-b37b3857f5e3" />
 
 4. The addon should show up in the addon list by now. Ensure it's enabled by hitting the checkbox next to the addon name in the list. There should also be an arrow that points right next to the checkbox here. You'll want to press that to expand the addon details. Here there an option for setting the path to the game root for SCP Containment Breach. You'll want to set this so that the importer can find assets referenced by the files you are importing.
 
