@@ -18,7 +18,7 @@ Installing the addon will require Blender 5.0+ at least.
 
 5. Go to the bottom left and find the icon with 3 lines going horizontally. Click it and hit save preferences.
 
-<img width="829" height="534" alt="image" src="https://github.com/user-attachments/assets/a1a7b1ec-9986-474d-87c7-f3e78775c61d" />
+<img width="842" height="546" alt="image" src="https://github.com/user-attachments/assets/8c2130a1-22bd-46ed-9591-3b603d3a5aa4" />
 
 At this point you should see options for importing and exporting B3D, X, and Rmesh files in your import and export menus.
 
