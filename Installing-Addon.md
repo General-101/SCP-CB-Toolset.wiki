@@ -12,7 +12,7 @@ Installing the addon will require Blender 5.0+ at least.
 
 <img width="842" height="546" alt="image" src="https://github.com/user-attachments/assets/734488c5-d305-4a9e-8a0a-2de6fa03c017" />
 
-4. The addon should show up in the addon list by now. Ensure it's enabled by hitting the checkbox next to the addon name in the list. Next to the checkbox there is an arrow that points right. You'll want to press that to expand the addon details. You'll find an option for setting the path to the game root for SCP Containment Breach. You'll want to set this so that the importer can find assets referenced by the files you are importing. The game root is the folder that contains your copy of SCP - Containment Breach.exe. You can find this easily by going to Steam and right clicking the game title in your library. Go inside the manage tab and click the browse file location option.
+4. The addon should show up in the addon list by now. Ensure it's enabled by hitting the checkbox next to the addon name in the list. Next to the checkbox there is an arrow that points right. You'll want to press that to expand the addon details. You'll find an option for setting the path to the game root for SCP Containment Breach. You'll want to set this so that the importer can find assets referenced by the files you are importing. The game root is the folder that contains your copy of SCP - Containment Breach.exe. You can find this easily by going to Steam and right clicking the game title in your library. Go inside the manage tab and click the browse local files option.
 
 <img width="842" height="547" alt="image" src="https://github.com/user-attachments/assets/1f3d4d6e-ebbf-499e-a0cf-23b5e1682897" />
 
