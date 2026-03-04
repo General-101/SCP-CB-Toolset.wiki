@@ -2,7 +2,7 @@ Installing the addon will require Blender 5.0+ at least.
 
 1. Grab the latest release from the releases tab on this repository. You'll want the file that goes something like scp-cb-asset-blender-toolset-v(numbers).zip. Never download the repository code directly. The code gets modified by the uploader to include version info and may not work when installed. 
 
-https://github.com/General-101/SCP-CB-Toolset/releases
+[Releases](/releases)
 
 2. Once you have the zip start up Blender and find the preferences option in the edit dropdown at the top left of your screen.
 
